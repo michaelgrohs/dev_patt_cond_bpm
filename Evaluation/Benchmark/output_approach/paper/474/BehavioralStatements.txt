@@ -1,3 +1,0 @@
-#statements:
-1
-In the model, "Revise" occurs after "Minor Revision" instead of "Conduct Study"

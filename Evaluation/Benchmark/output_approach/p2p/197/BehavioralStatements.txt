@@ -1,3 +1,0 @@
-#statements:
-1
-In the log, "Random activity 10" occurs after "Create PO" and before "Release PO"

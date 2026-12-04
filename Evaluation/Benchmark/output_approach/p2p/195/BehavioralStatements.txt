@@ -1,3 +1,0 @@
-#statements:
-1
-In the log, "Random activity 5" occurs after "Purchase SC" and before "Approve SC"

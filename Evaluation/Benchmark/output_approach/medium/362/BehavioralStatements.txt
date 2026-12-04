@@ -1,3 +1,0 @@
-#statements:
-1
-In the log, "Random activity 16" occurs after "Activity G" and before "Activity D"

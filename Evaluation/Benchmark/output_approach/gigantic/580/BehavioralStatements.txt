@@ -1,3 +1,0 @@
-#statements:
-1
-In the log, "Random activity 74" occurs after "Activity BM" and before "Activity BK"

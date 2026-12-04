@@ -1,3 +1,0 @@
-#statements:
-1
-In the log, "Random activity 11" occurs after "Activity W" and before "Activity V"

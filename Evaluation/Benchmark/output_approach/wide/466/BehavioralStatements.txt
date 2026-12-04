@@ -1,3 +1,0 @@
-#statements:
-1
-In the model, "Activity Z" occurs after "Activity AA" and before "Activity O"

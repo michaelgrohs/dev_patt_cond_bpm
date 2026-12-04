@@ -1,3 +1,0 @@
-#statements:
-1
-In the model, "Activity E" occurs after "Activity D" instead of "Activity A"

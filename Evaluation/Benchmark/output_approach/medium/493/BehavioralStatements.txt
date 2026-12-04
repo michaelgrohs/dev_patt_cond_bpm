@@ -1,3 +1,0 @@
-#statements:
-1
-In the log, "Random activity 22" occurs after "Activity U" and before "Activity X"

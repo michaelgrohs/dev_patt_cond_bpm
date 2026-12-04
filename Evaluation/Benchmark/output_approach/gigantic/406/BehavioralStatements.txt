@@ -1,3 +1,0 @@
-#statements:
-1
-In the log, "Random activity 38" occurs after "Activity AD" and before "Activity U"

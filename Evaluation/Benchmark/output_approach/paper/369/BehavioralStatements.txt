@@ -1,3 +1,0 @@
-#statements:
-1
-In the log, "Random activity 4" occurs after "Identify Problem" and before "Research Related Work"

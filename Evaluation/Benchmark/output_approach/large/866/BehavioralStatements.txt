@@ -1,3 +1,0 @@
-#statements:
-1
-In the log, "Random activity 1" occurs after "Activity H" and before "Activity F"

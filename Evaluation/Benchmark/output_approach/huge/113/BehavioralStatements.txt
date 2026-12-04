@@ -1,3 +1,0 @@
-#statements:
-1
-In the model, "Activity AO" occurs after "Activity AN" instead of "Activity AL"

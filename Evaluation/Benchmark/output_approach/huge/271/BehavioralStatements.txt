@@ -1,3 +1,0 @@
-#statements:
-1
-In the model, "Activity AS" occurs after "Activity AR" instead of "Activity A"

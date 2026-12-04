@@ -1,3 +1,0 @@
-#statements:
-1
-In the model, "Activity F" occurs after "Activity H" instead of "Activity D"

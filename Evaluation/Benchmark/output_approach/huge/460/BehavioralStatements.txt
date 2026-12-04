@@ -1,3 +1,0 @@
-#statements:
-1
-In the model, "Activity AD" occurs after "Activity AF" instead of "Activity R"

@@ -1,3 +1,0 @@
-#statements:
-1
-In the model, "Release PO" occurs after "Approve PO 2" instead of "Release PR"

@@ -1,3 +1,0 @@
-#statements:
-1
-In the model, "Activity BG" occurs after "Activity BF" and before "Activity BE"

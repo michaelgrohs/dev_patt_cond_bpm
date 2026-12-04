@@ -1,3 +1,0 @@
-#statements:
-1
-In the log, "Random activity 35" occurs after "Activity BD" and before "Activity BJ"

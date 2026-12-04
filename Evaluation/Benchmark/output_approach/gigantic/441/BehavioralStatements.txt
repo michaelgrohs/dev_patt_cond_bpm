@@ -1,3 +1,0 @@
-#statements:
-1
-In the model, "Activity G" occurs after "Activity C" and before "Activity K"

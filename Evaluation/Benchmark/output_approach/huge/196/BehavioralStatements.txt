@@ -1,3 +1,0 @@
-#statements:
-1
-In the model, "Activity AJ" occurs after "Activity AS" and before "Activity B"

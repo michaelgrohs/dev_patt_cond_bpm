@@ -1,3 +1,0 @@
-#statements:
-1
-In the model, "Activity BR" occurs after "Activity BQ" instead of "Activity BJ"

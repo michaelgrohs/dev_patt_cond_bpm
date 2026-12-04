@@ -1,3 +1,0 @@
-#statements:
-1
-In the log, "Random activity 12" occurs after "Research Related Work" and before "Develop Hypothesis"

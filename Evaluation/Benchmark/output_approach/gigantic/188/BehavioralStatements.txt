@@ -1,3 +1,0 @@
-#statements:
-1
-In the model, "Activity BH" occurs after "Activity BD" and before "Activity BI"

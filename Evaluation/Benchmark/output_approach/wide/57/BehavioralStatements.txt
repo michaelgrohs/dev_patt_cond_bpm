@@ -1,3 +1,0 @@
-#statements:
-1
-In the log, "Random activity 27" occurs after "Activity AF" and before "Activity O"

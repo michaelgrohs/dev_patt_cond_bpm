@@ -1,3 +1,0 @@
-#statements:
-1
-In the log, "Approve PO 1" occurs after "Post IR" and before "Release PO"

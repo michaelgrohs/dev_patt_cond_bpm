@@ -1,3 +1,0 @@
-#statements:
-1
-In the model, "Experiment" occurs after "Develop Method" instead of "Identify Problem"

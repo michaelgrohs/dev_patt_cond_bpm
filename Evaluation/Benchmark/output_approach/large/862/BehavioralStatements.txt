@@ -1,3 +1,0 @@
-#statements:
-1
-In the model, "Activity AG" occurs after "Activity AC" and before "Activity AK"

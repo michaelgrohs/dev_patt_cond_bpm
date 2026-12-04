@@ -1,3 +1,0 @@
-#statements:
-1
-In the model, "Minor Revision" occurs after "Review" instead of "Submit"

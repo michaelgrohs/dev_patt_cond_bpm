@@ -1,3 +1,0 @@
-#statements:
-1
-In the log, "Modify PO" occurs after "Sign PO" and before "Release PO"

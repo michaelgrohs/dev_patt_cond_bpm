@@ -1,3 +1,0 @@
-#statements:
-1
-In the log, "Random activity 33" occurs after "Activity O" and before "Activity P"

@@ -1,4 +1,0 @@
-#statements:
-2
-In the log, after "Activity I", "Activity M" is repeated while in the model it is not
-In the log, after "Activity M", "Activity N" is repeated while in the model it is not

@@ -1,3 +1,0 @@
-#statements:
-1
-In the log, "Random activity 6" occurs after "Approve SC" and before "Create PO"

@@ -1,3 +1,0 @@
-#statements:
-1
-In the model, "Activity BS" occurs after "Activity BV" instead of "Activity BG"

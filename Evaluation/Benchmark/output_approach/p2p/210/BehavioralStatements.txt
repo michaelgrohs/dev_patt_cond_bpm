@@ -1,3 +1,0 @@
-#statements:
-1
-In the model, "Purchase SC" occurs after "Create SC" and before "Approve SC"

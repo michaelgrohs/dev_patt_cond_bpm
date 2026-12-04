@@ -1,3 +1,0 @@
-#statements:
-1
-In the log, "Random activity 62" occurs after "Activity A" and before "Activity BZ"

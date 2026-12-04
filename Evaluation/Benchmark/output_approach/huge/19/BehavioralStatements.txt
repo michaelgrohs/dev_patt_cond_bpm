@@ -1,3 +1,0 @@
-#statements:
-1
-In the model, "Activity AW" occurs after "Activity AV" and before "Activity AU"

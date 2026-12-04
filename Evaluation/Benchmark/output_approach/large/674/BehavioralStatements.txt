@@ -1,3 +1,0 @@
-#statements:
-1
-In the model, "Activity AM" occurs after "Activity AO" and before "Activity AP"

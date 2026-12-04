@@ -1,3 +1,0 @@
-#statements:
-1
-In the log, after "Create PO", "Sign PO" is repeated while in the model it is not

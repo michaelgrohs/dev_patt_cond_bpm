@@ -1,3 +1,0 @@
-#statements:
-1
-In the model, "Release PR" occurs after "Create PR" and before "Create PO"

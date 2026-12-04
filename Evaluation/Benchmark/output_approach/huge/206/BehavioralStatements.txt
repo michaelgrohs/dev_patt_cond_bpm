@@ -1,3 +1,0 @@
-#statements:
-1
-In the model, "Activity AR" occurs after "Activity AQ" and before "Activity AS"

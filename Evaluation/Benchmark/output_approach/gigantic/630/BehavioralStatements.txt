@@ -1,3 +1,0 @@
-#statements:
-1
-In the log, "Random activity 24" occurs after "Activity BH" and before "Activity BI"
