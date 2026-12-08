@@ -6,4 +6,4 @@ Instructions to set up a conda environment:
 - cd into folder with notebook
 - jupyter notebook
 - select bi2 kernel
-- After you are done: conda activate
+- After you are done: conda deactivate
